@@ -263,9 +263,10 @@
                         {{/all}}
                     </label>
                     <p class="form-label form-label--alternate" data-product-backordered style="display:none;">
-                        <span data-qty-backordered-message></span>
+                        {{product.title}}: <span data-qty-backordered-message></span>
                         <span data-backorder-message></span>
                     </p>
+                    <ul class="productView-picklist-backorder" data-picklist-backorder-list style="display:none;"></ul>
                 </div>
                 {{> components/products/add-to-cart with_wallet_buttons=true}}
             </form>

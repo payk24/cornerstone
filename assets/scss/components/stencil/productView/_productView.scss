@@ -227,6 +227,20 @@
     margin-left: spacing("half");
 }
 
+.productView-picklist-backorder {
+    font-size: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.productView-picklist-backorder-item {
+    color: stencilColor("form-label-font-color");
+    font-family: fontFamily("headingSans");
+    font-size: fontSize("smallest");
+    margin-top: spacing("quarter");
+}
+
 
 // Details - Product Information
 // -----------------------------------------------------------------------------
